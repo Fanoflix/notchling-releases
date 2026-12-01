@@ -1,6 +1,6 @@
 cask "notchling" do
-  version "1.5.2"
-  sha256 "1cd555c07b8fae223d71ed29bbc728ea8d47f57cdab3170c1e5a372d79447e50"
+  version "1.5.3"
+  sha256 "5a8951f5761dd48bce7755bed1c26af95026ff64e724d37160357aa7a056d71c"
 
   url "https://github.com/Fanoflix/notchling-releases/releases/download/v#{version}/Notchling-#{version}.zip"
   name "Notchling"
